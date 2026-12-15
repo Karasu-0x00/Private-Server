@@ -439,7 +439,7 @@ Anim notifies (`AnimNotify_AkEvent`), data tables and some game fields want an *
 
    ```powershell
    $paks = "C:\...\DeadByDaylight\Content\Paks"
-   .\repak.exe unpack -q -o C:\DBDAudio\work\evt -i "DeadByDaylight/Content/Audio/AudioEvents/Dialog/Survivor/SVR_F19/AudioEvent_DIALOG_SVR_F19_MENU_STOP" "$paks\pakchunk1-WindowsNoEditor.pak"
+   .\repak.exe unpack -q -o C:\DBDAudio\work\evt -i "DeadByDaylight/Content/Audio/AudioEvents/Dialog/Survivor/SVR_F19/AudioEvent_DIALOG_SVR_F19_MENU_STOP.*" "$paks\pakchunk1-WindowsNoEditor.pak"
    ```
 
 2. Open the `.uasset` in **UAssetGUI** ([github.com/atenfyr/UAssetGUI](https://github.com/atenfyr/UAssetGUI)), engine version **4.27**.
