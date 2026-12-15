@@ -4,7 +4,7 @@ Build a brand-new survivor by hand: your own model, outfits, voice bank and perk
 
 **Game:** Dead by Daylight 6.7.2 · **Engine:** Unreal Engine 4.27 · **Audio:** Wwise 2021.1.11
 
-**Companion guide:** [DBD 6.7.2 audio modding](../DBD-Audio-Modding/README.md). Its Path C explains how to build a Wwise bank. This guide links to it instead of repeating it.
+**Companion guide:** [DBD 6.7.2 audio modding](../Audio Modding.md). Its Path C explains how to build a Wwise bank. This guide links to it instead of repeating it.
 
 ## Contents
 
