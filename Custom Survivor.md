@@ -81,8 +81,8 @@ You need a **Windows PC**, the **6.7.2 game files** with a working **private ser
 | Blender | 4.x / 5.x | Modelling and rigging | [blender.org](https://www.blender.org/) |
 | io_scene_psk_psa (Blender add-on) | latest | Importing the game's meshes with the full skeleton | Blender → *Get Extensions* → search **PSK** |
 | DBDModKit editor (UE 4.27) | 4.27 | Importing meshes and textures, perk Blueprints, cooking | Your DBDModKit install (see its `HOW_TO_USE.md`) |
-| Wwise 2021.1.11 | exactly 2021.1.x | Your voice bank | See the [audio guide](../DBD-Audio-Modding/README.md#requirements) |
-| bnktool.py + Python 3.8+ | — | Checking and fixing your bank | [audio guide](../DBD-Audio-Modding/README.md#appendix-bnktoolpy) |
+| Wwise 2021.1.11 | exactly 2021.1.x | Your voice bank | See the [audio guide](Audio%20Modding.md#requirements) |
+| bnktool.py + Python 3.8+ | — | Checking and fixing your bank | [audio guide](Audio%20Modding.md#appendix-bnktoolpy) |
 | An image editor | any (GIMP, Krita, Photoshop) | Textures, portraits, icons | — |
 | A text editor | any (VS Code, Notepad++) | Server JSON files | — |
 
@@ -491,7 +491,7 @@ Skip your own bank: in [Step 5](#step-5-the-two-pawns), **don't change the voice
 
 ### 9.2 Your own bank: the events
 
-Build a bank called **`SVR_NOVA`** following [Path C of the audio guide](../DBD-Audio-Modding/README.md#path-c-build-your-own-custom-sound-bank). Make Play events with these exact names (`AudioEvent_SVR_NOVA_` + suffix):
+Build a bank called **`SVR_NOVA`** following [Path C of the audio guide](Audio%20Modding.md#path-c-build-your-own-custom-sound-bank). Make Play events with these exact names (`AudioEvent_SVR_NOVA_` + suffix):
 
 | Priority | Suffix | When |
 | --- | --- | --- |
