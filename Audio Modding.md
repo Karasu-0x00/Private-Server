@@ -4,7 +4,7 @@ Change a sound, port one from a newer DBD build, or add a whole custom sound ban
 
 **Game:** Dead by Daylight 6.7.2 · **Engine:** Unreal Engine 4.27 · **Audio:** Wwise 2021.1.11 (bank version 140)
 
-**Files in this folder:** `README.md` (this guide) and [`bnktool.py`](bnktool.py) (the helper script it uses).
+**Files in this folder:** `Audio Modding.md` (this guide) and [`bnktool.py`](bnktool.py) (the helper script it uses).
 
 ## Contents
 
